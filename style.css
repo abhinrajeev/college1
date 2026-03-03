@@ -1,0 +1,85 @@
+/*
+Theme Name: College Professional Theme
+Theme URI: https://github.com/yourname/college-theme
+Author: Your Name
+Description: Professional college website theme for B.Tech and Degree courses
+Version: 1.0
+*/
+
+:root{
+  --primary:#1e3a8a;
+  --accent:#f59e0b;
+  --light:#f8fafc;
+  --dark:#0f172a;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  background:#f5f7fb;
+}
+
+/* Header */
+.site-header{
+  background:var(--primary);
+  color:#fff;
+  padding:18px 0;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#1e3a8a,#3b82f6);
+  color:#fff;
+  padding:80px 0;
+  text-align:center;
+}
+
+/* Course cards */
+.course-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+.course-card{
+  background:#fff;
+  border-radius:12px;
+  padding:24px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:.3s;
+}
+
+.course-card:hover{
+  transform:translateY(-6px);
+}
+
+.course-tag{
+  background:var(--accent);
+  color:#fff;
+  padding:4px 10px;
+  border-radius:6px;
+  font-size:12px;
+}
+
+.btn{
+  display:inline-block;
+  background:var(--primary);
+  color:#fff;
+  padding:10px 18px;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+/* Footer */
+.site-footer{
+  background:var(--dark);
+  color:#fff;
+  padding:40px 0;
+  text-align:center;
+}
